@@ -1,6 +1,5 @@
-runtime: python312
+runtime: custom
 env: flex
-entrypoint: gunicorn -b :$PORT main:app
 
 automatic_scaling:
   min_num_instances: 1
